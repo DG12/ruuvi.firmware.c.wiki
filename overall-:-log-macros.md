@@ -1,0 +1,1 @@
+macros for logging messages are only defined in log.h
